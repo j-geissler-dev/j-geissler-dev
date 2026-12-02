@@ -8,3 +8,9 @@ Excited to learn the fundamentals, build my first projects, and connect with gre
 
 ![coding](https://miro.medium.com/v2/resize:fit:1400/format:webp/0*7VyEZgzwUhQMeBqb)
 
+#### My Journey into Tech 🚀
+- 🌱 **Learn:** Build a solid foundation in IT and programming fundamentals
+- 🔍 **Explore:** Discover new technologies, tools, and workflows
+- 🛠️ **Build:** Apply what I learn in my very first hands-on projects
+- 📈 **Grow:** Improve step by step every single day
+- 🤝 **Connect:** Network with fellow learners and developers in the community
